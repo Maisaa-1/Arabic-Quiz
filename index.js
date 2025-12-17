@@ -3,10 +3,10 @@ const correctAnswers = {
     q1: 'B',
     q2: 'C',
     q3: 'A',
-    q4: 'C',
+    q4: 'B',
     q5: 'B',
     q6: 'A',
-    q7: 'B',
+    q7: 'A',
     q8: 'B',
     q9: 'B',
     q10: 'C'
@@ -53,4 +53,5 @@ function calculateScore() {
     }
     resultDiv.innerHTML = `<h2>نتائج الاختبار</h2><p>${feedbackMessage}</p>`;
     document.getElementById('submit-btn').disabled = true;
+
 }
